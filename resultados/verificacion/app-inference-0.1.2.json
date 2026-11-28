@@ -1,0 +1,47 @@
+{
+  "app_version": "0.1.2",
+  "classification_policy": "argmax; NoValido o zona incorrecta se muestran como Imagen no valida",
+  "visible_categories": [
+    "Piel con LSD",
+    "Piel sana",
+    "Imagen no valida",
+    "Ojo sano",
+    "Ojo rosado"
+  ],
+  "visible_scores": false,
+  "uncertain_state": false,
+  "localization": {
+    "full_image": true,
+    "overlapping_crops": 4,
+    "crop_fraction": 0.65,
+    "minimum_side_for_crops": 320,
+    "detection_threshold": 0.25,
+    "nms_iou": 0.45,
+    "limit": 100,
+    "synthetic_or_fallback_boxes": false
+  },
+  "weights_retrained": false,
+  "classifier_sha256": "f8c97bf65a7de86e9351efa40dbb534e7b630d88d2d75fbfbde360568f6181e8",
+  "detector_sha256": "ca42636ced212a44756260a71745fa518ba1fde62f2384bc8a82806d7168247c",
+  "validation_comparison": [
+    {
+      "tiled": false,
+      "threshold": 0.25,
+      "tp": 3,
+      "fp": 3,
+      "fn": 165,
+      "f1": 0.034482758620689655,
+      "negative_images_with_boxes": 0
+    },
+    {
+      "tiled": true,
+      "threshold": 0.25,
+      "tp": 13,
+      "fp": 24,
+      "fn": 155,
+      "f1": 0.12682926829268293,
+      "negative_images_with_boxes": 0
+    }
+  ],
+  "validation_limitations": "16 fotos, pesos existentes, evaluacion PyTorch CPU; no evaluacion en telefono ni nueva metrica de prueba. Mas cajas correctas y mas falsas cajas."
+}

@@ -1,0 +1,7 @@
+# Linux / Colab, Python 3.11–3.13. No usar nightly.
+-r requirements-training.txt
+ipywidgets==8.1.7
+litert-torch==0.10.0
+# La versión Python y la versión Android tienen numeración independiente.
+ai-edge-litert==2.3.0
+

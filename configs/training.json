@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "classifier": {
+    "image_size": 224,
+    "batch_size": 32,
+    "head_epochs": 10,
+    "fine_tune_epochs": 30,
+    "head_lr": 0.001,
+    "fine_tune_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "dropout": 0.2,
+    "patience": 8
+  },
+  "detector": {
+    "initial_weights": "yolo11n.pt",
+    "image_size": 640,
+    "epochs": 100,
+    "batch_size": 16,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0005,
+    "patience": 20
+  },
+  "inference": {
+    "classification_threshold": 0.7,
+    "classification_margin": 0.15,
+    "detection_threshold": 0.25,
+    "nms_iou": 0.45,
+    "max_detections": 100
+  }
+}
+

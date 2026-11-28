@@ -1,0 +1,422 @@
+[
+  {
+    "loss": 1.795163869857788,
+    "gradient_norm": 1.0404696464538574,
+    "weight_change_norm": 0.7679181098937988,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 1,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.24181725084781647,
+    "gradient_norm": 0.7354477643966675,
+    "weight_change_norm": 0.12009748071432114,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 2,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.29719793796539307,
+    "gradient_norm": 0.8846030235290527,
+    "weight_change_norm": 0.27443811297416687,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 3,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.1400284767150879,
+    "gradient_norm": 0.6094694137573242,
+    "weight_change_norm": 0.12338627874851227,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 4,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.19139283895492554,
+    "gradient_norm": 0.7683003544807434,
+    "weight_change_norm": 0.19182270765304565,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 5,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.1410461962223053,
+    "gradient_norm": 0.4438774287700653,
+    "weight_change_norm": 0.1462160050868988,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 6,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.160952627658844,
+    "gradient_norm": 0.4436326026916504,
+    "weight_change_norm": 0.16890470683574677,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 7,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.11303994804620743,
+    "gradient_norm": 0.5769111514091492,
+    "weight_change_norm": 0.10435961186885834,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 8,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.11897539347410202,
+    "gradient_norm": 0.7699960470199585,
+    "weight_change_norm": 0.11567780375480652,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 9,
+    "lr": 0.001
+  },
+  {
+    "loss": 0.1339527815580368,
+    "gradient_norm": 0.5797030329704285,
+    "weight_change_norm": 0.28869733214378357,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "head",
+    "epoch": 10,
+    "lr": 0.001
+  },
+  {
+    "loss": 1.3116672039031982,
+    "gradient_norm": 1.2881666421890259,
+    "weight_change_norm": 0.0020784931257367134,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 11,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.127019003033638,
+    "gradient_norm": 0.19680793583393097,
+    "weight_change_norm": 0.0006547649390995502,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 12,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.14616529643535614,
+    "gradient_norm": 0.3329147398471832,
+    "weight_change_norm": 0.0004459889605641365,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 13,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.09176710247993469,
+    "gradient_norm": 0.13534897565841675,
+    "weight_change_norm": 0.00031918587046675384,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 14,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.05217047780752182,
+    "gradient_norm": 0.16024969518184662,
+    "weight_change_norm": 0.0005965917953290045,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 15,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.06811773031949997,
+    "gradient_norm": 0.12677094340324402,
+    "weight_change_norm": 0.0005160296568647027,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 16,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.11125902086496353,
+    "gradient_norm": 0.2506403625011444,
+    "weight_change_norm": 0.0009179017506539822,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 17,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.031009141355752945,
+    "gradient_norm": 0.12708193063735962,
+    "weight_change_norm": 0.0006167444516904652,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 18,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.051315464079380035,
+    "gradient_norm": 0.1697634607553482,
+    "weight_change_norm": 0.000772935978602618,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 19,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.01818021759390831,
+    "gradient_norm": 0.03642304241657257,
+    "weight_change_norm": 0.0002644342603161931,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 20,
+    "lr": 0.0001
+  },
+  {
+    "loss": 0.02606395073235035,
+    "gradient_norm": 0.11056039482355118,
+    "weight_change_norm": 0.0010231240885332227,
+    "input_shape": [
+      32,
+      3,
+      224,
+      224
+    ],
+    "output_shape": [
+      32,
+      5
+    ],
+    "normalized_input_min": -2.1179039478302,
+    "normalized_input_max": 2.640000104904175,
+    "stage": "fine_tune",
+    "epoch": 21,
+    "lr": 0.0001
+  }
+]

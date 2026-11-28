@@ -1,0 +1,56 @@
+{
+  "architecture": "MobileNetV3 Small",
+  "initial_weights": "ImageNet IMAGENET1K_V1",
+  "config": {
+    "seed": 42,
+    "classifier": {
+      "image_size": 224,
+      "batch_size": 32,
+      "head_epochs": 10,
+      "fine_tune_epochs": 30,
+      "head_lr": 0.001,
+      "fine_tune_lr": 0.0001,
+      "weight_decay": 0.0001,
+      "dropout": 0.2,
+      "patience": 8
+    },
+    "detector": {
+      "initial_weights": "yolo11n.pt",
+      "image_size": 640,
+      "epochs": 100,
+      "batch_size": 16,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0005,
+      "patience": 20
+    },
+    "inference": {
+      "classification_threshold": 0.7,
+      "classification_margin": 0.15,
+      "detection_threshold": 0.25,
+      "nms_iou": 0.45,
+      "max_detections": 100
+    }
+  },
+  "best_epoch": 13,
+  "manifest_sha256": "b4e4c748c6c2bb3fac552621105d24d5bac408ddbca667aec2a7c0e1864ac81b",
+  "seconds": 241.48093914985657,
+  "device": "cuda",
+  "torch": "2.14.0+cu130",
+  "python": "3.13.16",
+  "train_samples": 1924,
+  "val_samples": 413,
+  "class_weights": [
+    0.7604743242263794,
+    2.0577540397644043,
+    0.8551111221313477,
+    0.9596009850502014,
+    1.0126315355300903
+  ],
+  "checkpoint_sha256": "e8b649c2dc24fe8759314e5c19eb4723976c6938b03c5cc820464fc175149192",
+  "label_review": {
+    "automatic_images": 2749,
+    "manual_images": 1,
+    "limitation": "Incluye etiquetas originales aceptadas automáticamente, sin verificar especie ni diagnóstico."
+  }
+}

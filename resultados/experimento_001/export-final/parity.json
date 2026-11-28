@@ -1,0 +1,41 @@
+{
+  "tolerance_atol": 0.001,
+  "tolerance_rtol": 0.001,
+  "samples": [
+    {
+      "task": "classifier",
+      "id": "00b205c045937673408e",
+      "max_absolute_error": 8.64267349243164e-06
+    },
+    {
+      "task": "classifier",
+      "id": "00742d62b6830664de0a",
+      "max_absolute_error": 1.0877847671508789e-05
+    },
+    {
+      "task": "classifier",
+      "id": "0ad07ce94089ee789774",
+      "max_absolute_error": 1.6689300537109375e-05
+    },
+    {
+      "task": "classifier",
+      "id": "00cdfc00c607fcde9fae",
+      "max_absolute_error": 1.621246337890625e-05
+    },
+    {
+      "task": "classifier",
+      "id": "02241adba52d88c9d4d3",
+      "max_absolute_error": 1.1920928955078125e-05
+    },
+    {
+      "task": "detector",
+      "id": "04418d505ef235bb34d3_456",
+      "max_absolute_error": 0.00054931640625
+    },
+    {
+      "task": "detector",
+      "id": "24eac99e1576e3f9d6b1_293",
+      "max_absolute_error": 0.001922607421875
+    }
+  ]
+}

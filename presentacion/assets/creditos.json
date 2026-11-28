@@ -1,0 +1,20 @@
+{
+  "portada": {
+    "file": "portada.png",
+    "method": "Herramienta integrada image_gen; imagen ilustrativa, no dato de entrenamiento",
+    "prompt": "Fotografia editorial ilustrativa de un bovino marron y blanco sano en un prado verde de altura, estribaciones andinas, luz de manana. Bovino en mitad derecha, espacio verde oscuro a izquierda. Anatomia realista, sin texto, logos, lesiones, cajas ni interfaz. Paleta bosque, salvia y ocre."
+  },
+  "localizacion": {
+    "file": "plano-localizacion.svg",
+    "source": "https://universe.roboflow.com/it22368348-disanayake-r-g-o-s/lsd-nodule-detection/dataset/1",
+    "declared_license": "CC BY 4.0",
+    "use": "Plano creado para la copia pública. Las coordenadas proceden de predicciones reales en una imagen de validación."
+  },
+  "matrix": "Matriz interactiva en HTML y graficos SVG, derivados de las evaluaciones y el historial del experimento 001.",
+  "font": "Manrope, SIL Open Font License 1.1; texto de licencia en OFL.txt",
+  "ejemplo_clasificacion": {
+    "file": "ilustracion-ojo.svg",
+    "use": "Ilustración creada para la copia pública. Las puntuaciones corresponden a otro ejemplo real del conjunto de prueba."
+  },
+  "diagrams": "Superficies CSS 3D y plano SVG conceptuales. No representan mapas de activacion extraidos del modelo."
+}

@@ -1,0 +1,12 @@
+[
+  {"name":"ojo_rosado", "scores":[0.02,0.02,0.02,0.9,0.04], "mode":"eye", "label":"OjoRosado", "run_detector":false},
+  {"name":"ojo_sano", "scores":[0.02,0.02,0.02,0.04,0.9], "mode":"eye", "label":"OjoSano", "run_detector":false},
+  {"name":"invalida", "scores":[0.02,0.02,0.9,0.03,0.03], "mode":"skin", "label":"NoValido", "run_detector":false},
+  {"name":"zona_incorrecta", "scores":[0.9,0.02,0.02,0.03,0.03], "mode":"eye", "label":"NoValido", "run_detector":false},
+  {"name":"piel_sana_aun_ejecuta_detector", "scores":[0.9,0.04,0.02,0.02,0.02], "mode":"skin", "label":"PielSana", "run_detector":true},
+  {"name":"piel_lsd_independiente_de_cajas", "scores":[0.04,0.9,0.02,0.02,0.02], "mode":"skin", "label":"PielConLSD", "run_detector":true},
+  {"name":"solo_la_clase_mayor", "scores":[0.36,0.4,0.14,0.05,0.05], "mode":"skin", "label":"PielConLSD", "run_detector":true},
+  {"name":"empate_orden_estable", "scores":[0.4,0.4,0.1,0.05,0.05], "mode":"skin", "label":"PielSana", "run_detector":true},
+  {"name":"ojo_en_modo_piel", "scores":[0.02,0.02,0.02,0.55,0.39], "mode":"skin", "label":"NoValido", "run_detector":false}
+]
+

@@ -1,0 +1,95 @@
+{
+  "task": "classification",
+  "split": "test",
+  "samples": 413,
+  "checkpoint_sha256": "e8b649c2dc24fe8759314e5c19eb4723976c6938b03c5cc820464fc175149192",
+  "manifest_sha256": "b4e4c748c6c2bb3fac552621105d24d5bac408ddbca667aec2a7c0e1864ac81b",
+  "metrics": {
+    "PielSana": {
+      "precision": 0.9019607843137255,
+      "recall": 0.8440366972477065,
+      "f1-score": 0.8720379146919431,
+      "support": 109.0
+    },
+    "PielConLSD": {
+      "precision": 0.6666666666666666,
+      "recall": 0.8,
+      "f1-score": 0.7272727272727273,
+      "support": 40.0
+    },
+    "NoValido": {
+      "precision": 0.96875,
+      "recall": 0.9587628865979382,
+      "f1-score": 0.9637305699481865,
+      "support": 97.0
+    },
+    "OjoRosado": {
+      "precision": 0.9876543209876543,
+      "recall": 0.9302325581395349,
+      "f1-score": 0.9580838323353293,
+      "support": 86.0
+    },
+    "OjoSano": {
+      "precision": 0.9302325581395349,
+      "recall": 0.9876543209876543,
+      "f1-score": 0.9580838323353293,
+      "support": 81.0
+    },
+    "accuracy": 0.9128329297820823,
+    "macro avg": {
+      "precision": 0.8910528660215162,
+      "recall": 0.9041372925945668,
+      "f1-score": 0.895841775316703,
+      "support": 413.0
+    },
+    "weighted avg": {
+      "precision": 0.9182475810438337,
+      "recall": 0.9128329297820823,
+      "f1-score": 0.9143460219789468,
+      "support": 413.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      92,
+      15,
+      2,
+      0,
+      0
+    ],
+    [
+      7,
+      32,
+      1,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      93,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      80,
+      6
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      80
+    ]
+  ],
+  "label_review": {
+    "automatic_images": 2749,
+    "manual_images": 1,
+    "limitation": "Incluye etiquetas originales aceptadas automáticamente, sin verificar especie ni diagnóstico."
+  },
+  "limitation": "Animal si se informó; grupo visual en el resto. Evaluación interna, no clínica."
+}

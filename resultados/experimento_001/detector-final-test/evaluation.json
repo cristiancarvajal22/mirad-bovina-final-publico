@@ -1,0 +1,13 @@
+{
+  "task": "detection",
+  "split": "test",
+  "checkpoint_sha256": "e606cc01bfd5332399022ec1995f17c05e329a8b86a395a934b5a2ecd3968bb0",
+  "manifest_sha256": "012d06f4b65608ec04f8a7e980c3e91b766c6bd6bc4f4da0775724318ad0a92c",
+  "samples": 23,
+  "metrics": {
+    "map50": 0.0652585528472441,
+    "map50_95": 0.01774662464419786,
+    "precision": 0.11028923401624184,
+    "recall": 0.20066889632107024
+  }
+}

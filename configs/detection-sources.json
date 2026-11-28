@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "workspace": "oms-workspace-prw77",
+      "project": "lumpy-skin-lesion-detection",
+      "version": 1,
+      "url": "https://universe.roboflow.com/oms-workspace-prw77/lumpy-skin-lesion-detection/dataset/1",
+      "declared_license": "CC BY 4.0",
+      "status": "preview_whole_animal_not_suitable",
+      "notes": "La vista previa pública observada el 27/11/2026 muestra el contorno de la vaca completa, no lesiones individuales. No usar sin verificar y corregir las anotaciones."
+    },
+    {
+      "workspace": "it22368348-disanayake-r-g-o-s",
+      "project": "lsd-nodule-detection",
+      "version": 1,
+      "url": "https://universe.roboflow.com/it22368348-disanayake-r-g-o-s/lsd-nodule-detection/dataset/1",
+      "declared_license": "CC BY 4.0",
+      "status": "downloaded_subset_screened",
+      "notes": "ZIP YOLOv8 v1 descargado el 27/11/2026: 618 imágenes aumentadas de 254 fuentes. Se inspeccionaron representantes y copias finales; se excluyeron casos ambiguos, collages y cajas regionales. La preparación final conserva 125 imágenes con negativos y 1659 cajas. Revisión visual académica, sin certificación veterinaria ni verificación de todos los derechos de las fotografías originales. Decisiones: work/detection-audit-2/review-final.csv."
+    }
+  ]
+}
+

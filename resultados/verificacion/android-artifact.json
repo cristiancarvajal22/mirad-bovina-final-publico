@@ -1,0 +1,32 @@
+{
+  "executed_utc": "2026-11-28T04:47:16.123936+00:00",
+  "apk": "android/app/build/outputs/apk/debug/app-debug.apk",
+  "apk_sha256": "b8a6a0876b87552620ce1a25d42561b237b340aec90a1c0e61fe94727a697c47",
+  "apk_bytes": 48068635,
+  "signature_valid": true,
+  "internet_permission": false,
+  "min_sdk": 26,
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64"
+  ],
+  "unit_tests": 8,
+  "failures": 0,
+  "errors": 0,
+  "model_assets": [
+    "assets/models/README.txt",
+    "assets/models/classifier.tflite",
+    "assets/models/lsd_detector.tflite",
+    "assets/models/metadata.json"
+  ],
+  "models_present": true,
+  "tested_on_physical_device": false,
+  "source_sha256": {
+    "android/app/src/main/java/bo/edu/miradabovina/BovineViewModel.kt": "77de11c517fa807d7f544533861d6a5dd850e0ac72b81441bde8eb2dff0f3561",
+    "android/app/src/main/java/bo/edu/miradabovina/Images.kt": "26acba21f8f84b4f9449399a6b2db2ee3f505e5a4ae1bbee93fdaf51c9cf8dcf",
+    "android/app/src/main/java/bo/edu/miradabovina/Logic.kt": "4db9a0d182323df923945b05a316de2b66440c16e3b86ad17e80e6aa511eacba",
+    "android/app/src/main/java/bo/edu/miradabovina/MainActivity.kt": "866b6cb6a0a68252385c203f688a2cd507cd91e77a7780c7cc92ce0ead4d84e6",
+    "android/app/src/main/java/bo/edu/miradabovina/ModelEngine.kt": "7f7e54681a4ee3c079f8017deb1f55fc3b18dbd3b373a05683d90c7c5e728dfc"
+  }
+}
